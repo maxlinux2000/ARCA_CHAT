@@ -1,5 +1,7 @@
 # ARCA_CHAT: Tu Bibliotecario IA Offline 📚🤖
 
+Este repositorio ha sido archivado porque ha sido reemplazado por el proyecto KASAII.
+
 **ARCA_CHAT** es una solución de inteligencia artificial diseñada para actuar como un bibliotecario personal, privado y resiliente. A diferencia de los modelos de chat comerciales, reside completamente en tu hardware, permitiéndote **dialogar directamente con tus propios documentos, libros y archivos** sin que un solo bit de información salga de tu equipo.
 
 El proyecto nace de la necesidad de rescatar, organizar y consultar el conocimiento digital personal en un entorno de soberanía tecnológica absoluta.
